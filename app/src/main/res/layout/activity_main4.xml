@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/wbg"
+    tools:context=".MainActivity3">
+
+    <TextView
+        android:id="@+id/cd"
+        android:layout_width="293dp"
+        android:layout_height="99dp"
+        android:fontFamily="@font/bungee"
+        android:gravity="center"
+        android:text="Command Detected :"
+        android:textColor="#6D51FD"
+        android:textSize="25dp"
+        android:layout_marginTop="100dp"
+        app:layout_constraintBottom_toTopOf="@id/command"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/command"
+        android:layout_width="215dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/rect"
+        android:fontFamily="@font/bungee"
+        android:gravity="center"
+        android:text=""
+        android:textColor="#A329F8"
+        android:textSize="20dp"
+        android:layout_marginTop="100dp"
+        app:layout_constraintBottom_toTopOf="@id/connect"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/cd" />
+
+    <Button
+        android:id="@+id/disconnect"
+        android:layout_width="356dp"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/black"
+        android:fontFamily="@font/bungee"
+        android:minHeight="48dp"
+        android:text="Disconnect"
+        android:textColor="@color/white"
+        android:textSize="20dp"
+        app:cornerRadius="15dp"
+        android:layout_marginTop="20dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/connect" />
+
+    <Button
+        android:id="@+id/connect"
+        android:layout_width="356dp"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/black"
+        android:fontFamily="@font/bungee"
+        android:minHeight="48dp"
+        android:text="Connect"
+        android:textColor="@color/white"
+        android:textSize="20dp"
+        app:cornerRadius="15dp"
+        android:layout_marginTop="200dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/command"
+        app:layout_constraintBottom_toTopOf="@id/disconnect"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
